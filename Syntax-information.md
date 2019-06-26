@@ -36,3 +36,5 @@ _3. Extracting #Program - the main part_
 * at the beginning of the statement, you are able to use 'if (-condition-) -expression-'
 * for condition testing, there are >,<,>=,<=,==,!= available
 * to test multiple conditions, stack if-clauses behind each other
+* blank lines are ignored
+* commentaries are possible: write '//' at the beginning of a line - it will be ignored, too
