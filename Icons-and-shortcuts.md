@@ -1,0 +1,1 @@
+# Overview about the available shortcuts and clickable icons
