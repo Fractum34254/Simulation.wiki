@@ -1,0 +1,1 @@
+> The reason of every mistake blamed on the computer consists out of two human mistakes. Including the one to blame the computer for the mistake.
