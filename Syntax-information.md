@@ -1,6 +1,6 @@
 # A guide to syntax information
 
-The [Simulation Setup](https://github.com/Fractum34254/Simulation-Setup) is doing part 1-... automatically, you only have to care about the actual program. Still, I want to lay out the complete process in order to make error handling much easier.
+The [Simulation Setup](https://github.com/Fractum34254/Simulation-Setup) is doing part 1 automatically, you only have to care about the actual program. Still, I want to lay out the complete process in order to make error handling much easier.
 
 The Physics Simulation Engine (PSE) reads out .txt-Files.
 Here's how:
@@ -38,3 +38,7 @@ _3. Extracting #Program - the main part_
 * to test multiple conditions, stack if-clauses behind each other
 * blank lines are ignored
 * commentaries are possible: write '//' at the beginning of a line - it will be ignored, too
+
+***
+
+If you still have question, please contact me.
