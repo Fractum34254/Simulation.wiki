@@ -29,4 +29,10 @@ _2. Extracting #Head information_
 * the code following this statement is only calculated once, but read out the same way as the repeated code below
 
 _3. Extracting #Program - the main part_
-* 
+* the program expects a variable, then an equal sign, then a mathematical expression (left to right)
+* if you use variables in the expression, make sure that you have initialized them somewhere above (can be in #Head)
+* within the expression, you can use +,-,*,/,^,(,) but no other sign
+* in front of braces, you can use sin, cos, tan, sqrt(square root), abs(absolute value), rnd(random float between 0 an value in the brace)
+* at the beginning of the statement, you are able to use 'if (-condition-) -expression-'
+* for condition testing, there are >,<,>=,<=,==,!= available
+* to test multiple conditions, stack if-clauses behind each other
