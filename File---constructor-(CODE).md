@@ -1,6 +1,6 @@
 _In this page:_
 * _constructor of File_
-* _no near explanation of the 'seetingNames'-map_
+* _no near explanation of the 'settingNames'-map_
 * _CalculateOnce()_
 * _SetUpButtons()_
 
