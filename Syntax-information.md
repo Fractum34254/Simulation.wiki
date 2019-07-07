@@ -2,7 +2,7 @@
 
 The [Simulation Setup](https://github.com/Fractum34254/Simulation-Setup) is doing part 1 automatically, you only have to care about the actual program. Still, I want to lay out the complete process in order to make error handling much easier.
 
-If you want a detailed tour through the code, check out the 'Constrcutor of File'-wiki page.
+If you want a detailed tour through the code, check out the '[File constructor (CODE)](https://github.com/Fractum34254/Simulation/wiki/File---constructor-(CODE))'-wiki page.
 
 The Physics Simulation Engine (PSE) reads out .txt-Files.
 Here's how:
