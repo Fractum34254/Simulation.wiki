@@ -1,8 +1,8 @@
-_In this page:
-* constructor of File
-* no near explanation of the 'seetingNames'-map
-* CalculateOnce()
-* SetUpButtons()_
+_In this page:_
+* _constructor of File_
+* _no near explanation of the 'seetingNames'-map_
+* _CalculateOnce()_
+* _SetUpButtons()_
 
 The constructor of the class _File_ is divided in 7 parts.
 ### 1. Parameters - lines 3-8
