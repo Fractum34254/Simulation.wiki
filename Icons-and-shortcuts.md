@@ -1,5 +1,5 @@
 # Overview about the available shortcuts and clickable icons
-In total, there are 9 different types of _icons_:
+In total, there are 9 different types of **icons**:
 * Save        (standard-disk symbol)
 * Refresh     (clockwise curved arrow)
 * Forward     (two right-pointing arrows)
@@ -14,7 +14,7 @@ If you mouse-over an icon, it shows a text what it does.
 
 ***
 
-There is a variety of _keyboard shortcuts_ already build in, but I keep adding new ones every now and then:
+There is a variety of **keyboard shortcuts** already build in, but I keep adding new ones every now and then:
 * ESC - close program
 * SPACE - play/pause all (if one is still running: pauses, else continues)
 * S - save all
