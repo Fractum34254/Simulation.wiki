@@ -14,7 +14,7 @@ The font is loaded out of resource 110 (IDB_BITMAP1, defined in 'Resource.rc').
 Open code file as a std::ifstream and test for existence -> throws exception
 ### 3. Load file settings - lines 21-391
 * lines 23-254: fill an unordered map mapping from std::string to std::function<void(std::ifstream&)>
-(see details on corresponding wiki pages)
+(see details on corresponding wiki page 'settingNames')
 * lines 256-259: set all settings to 'not initialized'
 * lines 261-265: find longest setting name to enable determination whether there was an error in the code file
 * lines 268-344: get characters out of every line until they match up with a setting name, then call the function corresponding to that setting (unordered map)
