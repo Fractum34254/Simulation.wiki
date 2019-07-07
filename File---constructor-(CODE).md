@@ -4,7 +4,9 @@ _In this page:_
 * _CalculateOnce()_
 * _SetUpButtons()_
 
-The constructor of the class _File_ is divided in 7 parts.
+***
+
+The constructor of the class **File** is divided in 7 parts.
 ### 1. Parameters - lines 3-8
 The name of the file, the offset between graphs, the available screen region and a reference to the eventmanager are passed.
 The font is loaded out of resource 110 (IDB_BITMAP1, defined in 'Resource.rc').
