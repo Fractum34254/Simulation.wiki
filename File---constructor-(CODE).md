@@ -23,9 +23,9 @@ Open code file as a std::ifstream and test for existence -> throws exception
 * lines 378-391: initialize every graph: screen region, offset to screen region, axis color, pixel color, y-axis name and a copy of the font
 ### 4. Load and execute #Head - lines 393-425
 * read line for line and execute each line individually
-### 5. Load #Program - lines 426-447 (and 695-754)
+### 5. Load #Program - lines 426-447 
 * read line for line and add them all up together in 'std::string code'
-### 6. Execute #Program once 
+### 6. Execute #Program once - lines 448-451 (and 695-754)
 * call 'CalculateOnce()':
 * create a stringstream out of 'code'
 * extract lines
