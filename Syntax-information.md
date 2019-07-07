@@ -23,6 +23,7 @@ _1. Extracting basic settings_
 * y Values (round braces for every different graph, in braces: multiple variables on one graph, spaces in between)
 * Time variable (just a single string)
 * Repeating per second (integer range from 5 to 1200)
+* the order of properties does not matter!
 
 _2. Extracting #Head information_
 * you have to put '#Head' after the basic settings, before the only one-time-calculated code
