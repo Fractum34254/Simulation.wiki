@@ -30,6 +30,7 @@ _2. Extracting #Head information_
 
 _3. Extracting #Program - the main part_
 * the program expects a variable, then an equal sign, then a mathematical expression (left to right)
+* floating point numbers have to be written with a dot, not a comma (e.g.: 0.001)!
 * if you use variables in the expression, make sure that you have initialized them somewhere above (can be in #Head)
 * within the expression, you can use +,-,*,/,^,(,) but no other sign
 * in front of braces, you can use sin, cos, tan, sqrt(square root), abs(absolute value), rnd(random float between 0 an value in the brace)
